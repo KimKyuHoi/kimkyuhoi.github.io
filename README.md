@@ -67,7 +67,7 @@ pnpm run deploy
 **KimKyuHoi (Andy)**
 
 - GitHub: [@KimKyuHoi](https://github.com/KimKyuHoi)
-- Email: kimkyuhoi.dev@gmail.com
+- Email: k546kh@gmail.com
 - LinkedIn: [KyuHoi Kim](https://www.linkedin.com/in/%EA%B7%9C%ED%9A%8C-%EA%B9%80-2ba0a5254/)
 
 ## � License
