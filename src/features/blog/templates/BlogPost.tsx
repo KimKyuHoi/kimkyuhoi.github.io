@@ -504,6 +504,11 @@ const PostBody = styled.section`
     border-radius: ${({ theme }) => theme.radius.sm};
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
 
+    /* 인용문 첫 줄에 제목을 쓰면 본문 제목의 위쪽 여백이 그대로 붙어 빈 공간이 생긴다. */
+    > :first-child {
+      margin-top: 0;
+    }
+
     p {
       margin: 0;
       font-size: 14.5px;
