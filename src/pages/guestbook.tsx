@@ -7,7 +7,7 @@ import { Skeleton } from '@/ui/Skeleton';
 import { useMounted } from '@/hooks/useMounted';
 import PageHeader from '@/components/PageHeader';
 
-const Utterances = React.lazy(() => import('@/features/blog/components/Utterances'));
+const Giscus = React.lazy(() => import('@/features/blog/components/Giscus'));
 
 const GuestbookPage: React.FC<PageProps> = ({ location }) => {
   const isMounted = useMounted();
@@ -18,7 +18,7 @@ const GuestbookPage: React.FC<PageProps> = ({ location }) => {
       <Comments>
         {isMounted ? (
           <Suspense fallback={<Skeleton height="300px" />}>
-            <Utterances issueTerm="guestbook" />
+            <Giscus term="guestbook" />
           </Suspense>
         ) : (
           <Skeleton height="300px" />

@@ -13,7 +13,7 @@ import PlayerBar from '@/features/blog/components/PlayerBar';
 import PostCard, { categoryPath, tagPath } from '@/features/blog/components/PostCard';
 import useImageZoom from '@/features/blog/hooks/useImageZoom';
 
-const Utterances = React.lazy(() => import('@/features/blog/components/Utterances'));
+const Giscus = React.lazy(() => import('@/features/blog/components/Giscus'));
 
 // 빌드할 때 만들어 두는 글별 공유 이미지의 경로. gatsby-node.js의 ogImageName과 같은 규칙이어야 한다.
 const ogImagePath = (slug: string) => `/og/${slug.replace(/^\/|\/$/g, '').replace(/\//g, '-')}.png`;
@@ -66,9 +66,6 @@ const BlogPostTemplate: React.FC<PageProps<Queries.BlogPostBySlugQuery>> = ({ da
                 <Lead itemProp="description">{post.frontmatter.description}</Lead>
               ) : null}
               <Meta>
-                <Author to="/about/" rel="author">
-                  김규회
-                </Author>
                 <time dateTime={post?.frontmatter?.rawDate || undefined}>
                   {post?.frontmatter?.date}
                 </time>
@@ -150,7 +147,7 @@ const BlogPostTemplate: React.FC<PageProps<Queries.BlogPostBySlugQuery>> = ({ da
 
           {isMounted ? (
             <Suspense fallback={<Skeleton height="300px" />}>
-              <Utterances />
+              <Giscus />
             </Suspense>
           ) : (
             <Skeleton height="300px" />
@@ -326,21 +323,6 @@ const Lead = styled.p`
 
   @media (max-width: 768px) {
     font-size: 16px;
-  }
-`;
-
-const Author = styled(Link)`
-  font-weight: 700;
-  color: ${({ theme }) => theme.text.primary};
-
-  &:hover {
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
-
-  @media (hover: none) {
-    margin: -8px;
-    padding: 8px;
   }
 `;
 

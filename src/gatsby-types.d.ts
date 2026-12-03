@@ -2843,10 +2843,5 @@ type PostsPageQueryVariables = Exact<{ [key: string]: never; }>;
 
 type PostsPageQuery = { readonly allMarkdownRemark: { readonly nodes: ReadonlyArray<{ readonly excerpt: string | null, readonly fields: { readonly slug: string | null } | null, readonly frontmatter: { readonly title: string | null, readonly date: string | null, readonly description: string | null, readonly category: string | null, readonly tags: ReadonlyArray<string | null> | null, readonly featured: boolean | null, readonly hero: string | null } | null }> } };
 
-type UtterancesRepoQueryQueryVariables = Exact<{ [key: string]: never; }>;
-
-
-type UtterancesRepoQueryQuery = { readonly site: { readonly siteMetadata: { readonly utterancesRepo: string | null } | null } | null };
-
 
 }
