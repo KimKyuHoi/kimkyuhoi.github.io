@@ -1,6 +1,6 @@
 ---
 title: '3장. 분산 시스템의 이론과 데이터 구조'
-date: '2026-11-09'
+date: '2026-11-16'
 description: 'System Design 시리즈 3장.'
 tags: ['System Design']
 category: 'System Design'
